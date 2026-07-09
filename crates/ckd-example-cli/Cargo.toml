@@ -1,0 +1,23 @@
+[package]
+name = "ckd-example-cli"
+version = { workspace = true }
+license = { workspace = true }
+edition = { workspace = true }
+
+[dependencies]
+anyhow = { workspace = true }
+blstrs = { workspace = true }
+clap = { workspace = true }
+derive_more = { workspace = true, features = ["from_str", "constructor"] }
+elliptic-curve = { workspace = true }
+hex = { workspace = true }
+hkdf = { workspace = true }
+near-mpc-contract-interface = { workspace = true, features = ["blstrs"] }
+rand_core = { workspace = true, features = ["getrandom"] }
+serde = { workspace = true }
+serde_json = { workspace = true }
+sha2 = { workspace = true }
+sha3 = { workspace = true }
+
+[lints]
+workspace = true

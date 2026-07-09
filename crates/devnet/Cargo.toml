@@ -1,0 +1,42 @@
+[package]
+name = "mpc-devnet"
+version = { workspace = true }
+license = { workspace = true }
+edition = { workspace = true }
+
+[dependencies]
+anyhow = { workspace = true }
+blstrs = { workspace = true }
+borsh = { workspace = true }
+bs58 = { workspace = true }
+clap = { workspace = true }
+ed25519-dalek = { workspace = true }
+flume = { workspace = true }
+futures = { workspace = true }
+group = { workspace = true }
+hex = { workspace = true }
+mpc-primitives = { workspace = true }
+near-account-id = { workspace = true }
+near-crypto-public = { workspace = true }
+near-jsonrpc-client = { workspace = true }
+near-jsonrpc-primitives = { workspace = true }
+near-mpc-bounded-collections = { workspace = true }
+near-mpc-contract-interface = { workspace = true, features = [
+    "blstrs",
+    "ed25519-dalek",
+    "near",
+] }
+# `test_utils` provides the `SignedTransaction` convenience constructors.
+near-primitives = { workspace = true, features = ["test_utils"] }
+near-sdk = { workspace = true, features = ["non-contract-usage"] }
+node-types = { workspace = true }
+rand = { workspace = true }
+reqwest = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+serde_yaml = { workspace = true }
+tokio = { workspace = true }
+tokio-util = { workspace = true }
+
+[lints]
+workspace = true

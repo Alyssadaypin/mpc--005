@@ -1,0 +1,51 @@
+{
+  "_comment": "Gas thresholds in GGas keyed by participant count. Fields correspond to Participants struct operations. buffer_percent is added to account for fluctuations.",
+  "buffer_percent": 25.0,
+  "thresholds": {
+    "10": {
+      "len": 3250,
+      "is_participant": 3280,
+      "info": 3280,
+      "validate": 3290,
+      "serialization": 3270,
+      "insert": 3700,
+      "update_info": 3720
+    },
+    "30": {
+      "len": 3660,
+      "is_participant": 3700,
+      "info": 3700,
+      "validate": 3810,
+      "serialization": 3730,
+      "insert": 4600,
+      "update_info": 4630
+    },
+    "40": {
+      "len": 3900,
+      "is_participant": 3940,
+      "info": 3940,
+      "validate": 4120,
+      "serialization": 3980,
+      "insert": 5100,
+      "update_info": 5130
+    },
+    "100": {
+      "len": 5300,
+      "is_participant": 5400,
+      "info": 5400,
+      "validate": 5900,
+      "serialization": 5500,
+      "insert": 7800,
+      "update_info": 7870
+    },
+    "400": {
+      "len": 13600,
+      "is_participant": 13600,
+      "info": 13600,
+      "validate": 15400,
+      "serialization": 14200,
+      "insert": 21600,
+      "update_info": 21800
+    }
+  }
+}

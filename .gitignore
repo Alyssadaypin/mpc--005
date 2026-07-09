@@ -1,0 +1,36 @@
+# IDE configs
+.idea
+venv
+.vscode
+
+# Lock file generated in contract integration tests
+*.itest.build.lock
+
+**/res/
+**/target/
+**/__pycache__/
+
+# Generated on MacOs' file explorer - https://en.wikipedia.org/wiki/.DS_Store
+*.DS_Store
+
+# Files for launcher
+**/.app-compose.json
+
+# Nix
+.direnv/
+result
+result-*
+
+.envrc
+
+# Agents
+.claude
+.codex
+CLAUDE.local.md
+
+# mise tool version manager
+mise.toml
+.mise/
+
+# Local git worktrees
+.worktrees/

@@ -1,0 +1,27 @@
+[package]
+name = "backup-cli"
+version = { workspace = true }
+license = { workspace = true }
+edition = { workspace = true }
+
+[dependencies]
+anyhow = { workspace = true }
+clap = { workspace = true }
+ed25519-dalek = { workspace = true }
+mpc-node = { workspace = true }
+near-account-id = { workspace = true }
+near-mpc-contract-interface = { workspace = true }
+rand = { workspace = true }
+rand_core = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+
+[dev-dependencies]
+mpc-node = { workspace = true, features = ["test-utils"] }
+rstest = { workspace = true }
+tempfile = { workspace = true }
+
+[lints]
+workspace = true

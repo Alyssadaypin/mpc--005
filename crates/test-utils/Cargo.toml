@@ -1,0 +1,19 @@
+[package]
+name = "test-utils"
+version = { workspace = true }
+license = { workspace = true }
+edition = { workspace = true }
+
+[dependencies]
+cargo-near-build = { workspace = true }
+hex = { workspace = true }
+mpc-attestation = { workspace = true, features = ["test-utils"] }
+mpc-primitives = { workspace = true }
+near-mpc-contract-interface = { workspace = true }
+near-sdk = { workspace = true, features = ["non-contract-usage"] }
+serde_json = { workspace = true }
+serde_yaml = { workspace = true }
+sha2 = { workspace = true }
+
+[lints]
+workspace = true
